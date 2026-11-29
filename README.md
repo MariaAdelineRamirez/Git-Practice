@@ -1,2 +1,4 @@
 # Git-Practice
 Git practice
+
+Adding text to commit.
